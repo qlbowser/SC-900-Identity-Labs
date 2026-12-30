@@ -17,5 +17,4 @@ Each lab includes a brief walkthrough, redacted screenshots, and key takeaways f
 | Lab | IAM Skills Demonstrated |
 | --- | --- |
 | [Lab 01 – Tenant Setup and Emergency Access](Lab-01-Tenant-Setup-and-Emergency-Access/) | Microsoft Entra ID, licensing, MFA, directory roles, security groups, FIDO2 passkeys, Temporary Access Pass, sign-in monitoring |
- 
-**Next lab:** Conditional Access policy configuration and report-only testing.
+| [Lab 02 – Zero Trust & Policy Validation](Lab-02-Zero-Trust-and-Policy-Validation/) | Zero Trust, least privilege, P1 licensing, group-based Conditional Access, phishing-resistant MFA, emergency access exclusions, What If simulations, report-only sign-in auditing |
